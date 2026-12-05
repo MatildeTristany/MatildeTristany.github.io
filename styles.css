@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#f5f8f3;--ink:#203426;--muted:#586a5a;--blue:#326c38;--line:#dce5d6;--white:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 'DM Sans',sans-serif}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #669542;outline-offset:5px}h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.25;margin:0;color:var(--ink)}h2{font-size:clamp(28px,3vw,38px);letter-spacing:-1.2px}h3{font-size:19px;font-weight:700}p{margin:12px 0;color:var(--muted)}header{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:25px 32px;gap:20px}.brand{font:800 23px Manrope,sans-serif;color:var(--ink);letter-spacing:-1px}.brand span{color:var(--blue)}nav{display:flex;gap:27px}nav a{font-size:14px;color:var(--muted)}nav a.active{color:var(--blue)}.hero{position:relative;text-align:center;padding:48px 24px 88px;background:radial-gradient(ellipse at 72% 30%,#c7dda844,transparent 45%),radial-gradient(ellipse at 25% 52%,#d6e9c366,transparent 48%)}.hero-art{width:280px;height:112px;margin:0 auto 28px;color:#719451}.hero-art svg{width:100%;height:100%}.eyebrow{color:var(--blue);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:2px;margin:0 0 17px}.hero h1{font-size:clamp(45px,6vw,76px);font-weight:800;letter-spacing:-3.5px;line-height:1.13}.hero h1 span{background:linear-gradient(110deg,#285b31,#6c912c);background-clip:text;color:transparent}.role{font-size:clamp(17px,2vw,22px);letter-spacing:.3px;margin:23px 0}.intro{max-width:650px;margin:20px auto;font-size:18px}.location{font-size:14px}.actions{display:flex;justify-content:center;gap:12px;margin-top:30px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;justify-content:center;border:1px solid #c9d6c2;border-radius:8px;padding:11px 23px;color:var(--ink);background:#ffffff80;font-weight:600;font-size:15px;transition:transform .15s,background .15s}.button:hover{background:#e5efdb;text-decoration:none;transform:translateY(-2px)}.primary{background:var(--blue);border-color:var(--blue);color:white}.primary:hover{background:#254f2b}.section{max-width:1050px;margin:auto;padding:76px 28px;border-bottom:1px solid var(--line)}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px}.section-heading>p{font-size:15px;margin:0}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:45px;margin-top:18px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tags span{background:#e8efdf;color:#4c673d;padding:3px 10px;border-radius:5px;font-size:13px}.timeline article{display:grid;grid-template-columns:190px 1fr;gap:24px;padding:0 0 38px}.timeline article>div{border-left:1px solid #bfd0b5;padding-left:30px;position:relative}.timeline article>div:before{content:'';position:absolute;left:-5px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--blue)}.date{font-size:14px;color:var(--muted);margin:0;white-space:nowrap}.kind{display:block;font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:var(--blue);margin-bottom:7px}.org{font-weight:600;color:#465e43;margin:7px 0}.detail{font-size:13px}.timeline article:last-child{padding-bottom:0}.publications article{display:grid;grid-template-columns:150px 1fr 65px;gap:20px;padding:27px 0;border-bottom:1px solid var(--line)}.publications article:first-child{padding-top:0}.publications article:last-child{border:0;padding-bottom:0}.publications h3{font-size:18px;line-height:1.5}.publications h3 a{color:var(--ink)}.publications h3 a:hover{color:var(--blue)}.publications p:not(.date){font-size:14px;margin:8px 0 0}.pub-type{font-size:13px;color:#687b60;text-align:right;padding-top:4px}.spotlight{display:inline-block;margin-left:9px;background:#e6efdb;color:var(--blue);border-radius:4px;padding:1px 8px;font-size:12px}.coming{font-size:14px;color:var(--muted)}.project-placeholder{display:flex;gap:32px;padding:35px;border:1px dashed #b9cdaa;border-radius:12px;background:#edf3e7}.project-placeholder p{max-width:620px}.project-placeholder a{font-weight:600;font-size:14px}.code-symbol{font:500 45px/1.5 monospace;color:#819b68}.education{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:35px}.education article{padding:26px 22px;border:1px solid var(--line);border-radius:10px;background:#ffffff80}.education h3{font-size:18px;margin-top:16px}.education p{font-size:14px}.contact{text-align:center;padding:80px 24px;background:radial-gradient(ellipse at center,#dcebcf55,transparent 65%)}.contact h2{font-size:clamp(32px,4vw,47px)}.contact p{margin:20px 0 27px}.text-link{display:block;font-size:14px;margin-top:17px}footer{max-width:1100px;padding:30px 28px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px}footer p,footer>a:last-child{font-size:13px}.skip{position:absolute;left:15px;top:-60px;z-index:5;background:white;padding:10px}.skip:focus{top:10px}@media(max-width:700px){header{padding:20px;align-items:flex-start;flex-direction:column;gap:17px}nav{gap:17px;flex-wrap:wrap}nav a{font-size:13px}.hero{padding:30px 20px 60px}.hero h1{letter-spacing:-2px}.hero-art{width:220px;height:85px}.intro{font-size:16px}.section{padding:48px 22px}.section-heading{display:block}.section-heading>p,.coming{display:block;margin-top:16px}.two-col{grid-template-columns:1fr;gap:0}.timeline article{grid-template-columns:1fr;gap:12px}.timeline article>div{padding-left:22px}.publications article{grid-template-columns:1fr;gap:8px}.pub-type{display:none}.education{grid-template-columns:1fr;gap:15px}.project-placeholder{padding:25px;gap:18px}.code-symbol{display:none}footer{flex-wrap:wrap}footer p{order:3;width:100%;margin:0}.hero .eyebrow{font-size:12px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+
+/* LinkedIn-inspired artwork cover and overlapping profile photo. */
+.hero{max-width:1180px;margin:0 auto;padding-top:0;background:radial-gradient(ellipse at 50% 65%,#dfebd466,transparent 65%)}
+.cover-image{height:260px;overflow:hidden;border-radius:14px;margin:0 8px;background:#e5ecdd}
+.cover-image img{width:100%;height:100%;object-fit:cover;object-position:center 48%;display:block}
+.profile-avatar{position:relative;width:124px;height:124px;margin:-62px auto 27px;border:7px solid var(--bg);border-radius:50%;display:grid;place-items:center;background:#e0ebd4;color:#35613a;box-shadow:0 3px 14px #243b2420;font:700 38px Manrope,sans-serif;letter-spacing:-2px}
+@media(max-width:700px){.hero{padding-top:0}.cover-image{height:190px;margin:0 -20px;border-radius:0}.profile-avatar{width:106px;height:106px;margin-top:-53px;font-size:32px;border-width:6px}}
+
+.profile-avatar{overflow:hidden}.profile-avatar img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+
+/* Closing artwork keeps its full composition and signature visible. */
+.contact{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:65px;align-items:center;text-align:left;background:none}
+.closing-art{margin:0}.closing-art img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.contact-copy h2{font-size:clamp(30px,3.5vw,44px)}
+@media(max-width:700px){.contact{grid-template-columns:1fr;gap:34px;text-align:center}.closing-art{max-width:245px;margin:0 auto}.contact-copy h2{font-size:32px}}
+
+/* Trim only the illustration’s blank upper and lower edges. */
+.closing-art{overflow:visible;aspect-ratio:auto}.closing-art img{transform:none}
+
+/* Keep the closing illustration beside the copy on medium and wider screens. */
+@media(min-width:440px) and (max-width:700px){
+ .contact{grid-template-columns:minmax(110px,30%) minmax(0,1fr);gap:22px;text-align:left}
+ .closing-art{width:100%;max-width:none;margin:0}
+ .contact-copy h2{font-size:clamp(24px,4.4vw,30px);letter-spacing:-.8px}
+ .contact-copy p{font-size:15px}.contact-copy p br{display:none}
+ .contact-copy .eyebrow{font-size:12px;letter-spacing:1.4px}
+ .contact-copy .button{padding:10px 16px}
+}
+
+/* Show more of the cover; preserve the supplied closing image in full. */
+.cover-image{height:260px;background:#e5ecdd}
+.cover-image img{object-fit:cover;object-position:center 48%}
+.closing-art{max-width:280px;justify-self:center;width:100%}
+@media(max-width:700px){.cover-image{height:190px}.closing-art{max-width:220px}}
+@media(min-width:440px) and (max-width:700px){.closing-art{max-width:none}}
+
+.cover-image{display:block;position:relative;cursor:zoom-in}.artwork-hint{position:absolute;right:14px;bottom:14px;background:#ffffffed;color:#203426;border-radius:6px;padding:5px 11px;font-size:13px;font-weight:600;box-shadow:0 2px 8px #0002}.cover-image:hover .artwork-hint{text-decoration:underline}
+
+.closing-art-link{display:block;cursor:zoom-in;color:var(--ink)}.closing-art-hint{display:block;text-align:center;font-size:13px;font-weight:600;margin-top:10px}.closing-art-link:hover .closing-art-hint{text-decoration:underline}
+
+/* Scholarships live with the degree they supported. */
+.education{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.education>article:first-child{grid-column:1 / -1}
+.degree-awards{border-top:1px solid var(--line);margin-top:24px;padding-top:20px}
+.degree-awards h4{margin:0 0 18px;color:var(--blue);font-size:14px;font-weight:700}
+.degree-awards ul{padding:0;margin:0;list-style:none}
+.degree-awards li{border-left:2px solid #b9cdaa;padding-left:14px;margin:0 0 22px}
+.degree-awards li:last-child{margin-bottom:0}
+.degree-awards strong{display:block;font-size:15px;line-height:1.5;font-weight:600}
+.degree-awards span,.degree-awards small{display:block;color:var(--muted);font-size:14px;margin-top:4px;line-height:1.6}
+@media(max-width:700px){.education{grid-template-columns:1fr}}
+
+/* Fill each timeline rail to the reading position, in either scroll direction. */
+.scroll-timeline article>div::after{content:'';position:absolute;left:-1px;top:0;bottom:0;width:2px;background:var(--blue);transform:scaleY(var(--timeline-progress,0));transform-origin:top;pointer-events:none}
+.scroll-timeline article>div::before{z-index:1;background:#c5d2be;box-shadow:0 0 0 3px var(--bg);transition:background .18s ease,box-shadow .18s ease}
+.scroll-timeline article>div.timeline-reached::before{background:var(--blue);box-shadow:0 0 0 3px var(--bg),0 0 0 5px #326c3826}
+@media(prefers-reduced-motion:reduce){.scroll-timeline article>div::after{display:none}.scroll-timeline article>div::before{transition:none}}
+
+/* A larger portrait that scales smoothly from phones to wide screens. */
+.profile-avatar{--portrait-size:clamp(150px,calc(100px + 9vw),240px);width:var(--portrait-size);height:var(--portrait-size);margin-top:calc(var(--portrait-size) / -2);margin-bottom:32px;border-width:clamp(6px,.65vw,9px);flex-shrink:0}
