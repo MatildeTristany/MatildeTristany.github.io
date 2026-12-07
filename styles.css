@@ -120,3 +120,17 @@
 :root { --bg: #ffffff; }
 .hero { background: none; }
 .profile-avatar { background: var(--bg); }
+
+#contact {
+  justify-content: center;
+  gap: clamp(1.5rem, 4vw, 3.25rem);
+  text-align: center;
+}
+#contact .closing-art {
+  max-width: 11rem;
+  margin-inline: auto;
+}
+@media (min-width: 440px) {
+  #contact { grid-template-columns: clamp(8rem, 23vw, 14rem) auto; }
+  #contact .closing-art { max-width: none; }
+}
