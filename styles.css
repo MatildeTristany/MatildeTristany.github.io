@@ -110,3 +110,13 @@
   mask-composite: exclude;
 }
 .project-figure-frame .feedback-figure { clip-path: inset(6.8% 0 0); }
+
+/* Keep section introductions below their headings at desktop widths too. */
+@media (min-width: 701px) {
+  .section-heading { display: block; }
+  .section-heading > p { margin-top: 16px; }
+}
+
+:root { --bg: #ffffff; }
+.hero { background: none; }
+.profile-avatar { background: var(--bg); }
