@@ -122,13 +122,15 @@
 .profile-avatar { background: var(--bg); }
 
 #contact {
-  justify-content: center;
+  justify-content: start;
   gap: clamp(1.5rem, 4vw, 3.25rem);
-  text-align: center;
+  text-align: left;
 }
+#contact .contact-copy h2 { margin-bottom: 1.5rem; }
 #contact .closing-art {
+  justify-self: start;
   max-width: 11rem;
-  margin-inline: auto;
+  margin-inline: 0;
 }
 @media (min-width: 440px) {
   #contact { grid-template-columns: clamp(8rem, 23vw, 14rem) auto; }
