@@ -1,0 +1,13 @@
+Learning Cortical Hierarchies
+Figure 1 from "Learning cortical hierarchies with temporal Hebbian updates"
+by Pau Vilimelis Aceituno, Matilde Tristany Farinha, Reinhard Loidl, and Benjamin F. Grewe
+(Frontiers in Computational Neuroscience, 2023).
+https://doi.org/10.3389/fncom.2023.1136010
+Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+The portfolio display hides the panel letters.
+
+Deep Feedback Control
+Diagram from the Deep Feedback Control repository documentation.
+https://github.com/MatildeTristany/strong_dfc/blob/main/docs/html/_images/dfc.png
+Apache License 2.0 (included in dfc-license.txt).
+The portfolio display hides the panel letters.

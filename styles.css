@@ -60,3 +60,53 @@
 
 /* A larger portrait that scales smoothly from phones to wide screens. */
 .profile-avatar{--portrait-size:clamp(150px,calc(100px + 9vw),240px);width:var(--portrait-size);height:var(--portrait-size);margin-top:calc(var(--portrait-size) / -2);margin-bottom:32px;border-width:clamp(6px,.65vw,9px);flex-shrink:0}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+  margin: 1rem 0 2.25rem;
+}
+.project-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.35rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #ffffff80;
+}
+.project-card h4 { margin: 0; font: 700 1.1rem/1.4 Manrope, sans-serif; }
+.project-card h4 a { text-decoration: underline; text-underline-offset: .2em; }
+.project-card p { margin: .65rem 0 1rem; }
+.project-profile { font-weight: 600; }
+.project-figure { margin: 0 0 1rem; }
+.project-figure img {
+  display: block;
+  width: 100%;
+  height: 10rem;
+  object-fit: contain;
+  padding: .5rem;
+  border-radius: 6px;
+  background: #fff;
+}
+.project-paper { align-self: flex-start; font-size: .875rem; text-decoration: underline; text-underline-offset: .18em; }
+.project-credits { margin-inline-start: 1rem; font-size: .875rem; }
+.project-figure-frame {
+  display: grid;
+  place-items: center;
+  height: 10rem;
+  padding: .5rem;
+  border-radius: 6px;
+  background: #fff;
+}
+.project-figure-frame img { height: auto; padding: 0; border-radius: 0; }
+.project-figure-frame .hebbian-figure {
+  max-width: 16.675rem;
+  /* Hide the three panel letters in the outer margin, leaving the plots intact. */
+  clip-path: polygon(2% 0, 59% 0, 59% 4%, 61% 4%, 61% 0, 100% 0,
+    100% 100%, 0 100%, 0 4%, 2% 4%);
+  /* The interior letter needs a separate cutout. */
+  mask: linear-gradient(#000 0 0), linear-gradient(#000 0 0) 60.2% 53.2% / 1.7% 3.8% no-repeat;
+  mask-composite: exclude;
+}
+.project-figure-frame .feedback-figure { clip-path: inset(6.8% 0 0); }
