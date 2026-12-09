@@ -20,11 +20,15 @@
   <div class="section-heading">
     <div><p class="eyebrow">Code &amp; experiments</p><h2>Projects</h2></div>
   </div>
-  <h3>PhD Research</h3>
   <div class="project-grid">
     <article class="project-card">
-      <h4><a href="https://github.com/MatildeTristany/stdp_dfc">Learning Cortical Hierarchies</a></h4>
-      <p>Uses the timing of neural activity to update synapses and train deep networks with a biologically motivated learning rule.</p>
+      <h3><a href="https://github.com/MatildeTristany/myeloid-leukemia">Myeloid Leukemia Survival Prediction</a></h3>
+      <p>I built a survival prediction pipeline that combines clinical and molecular features and compares Cox regression, random survival forests, and gradient boosting.</p>
+      <div class="project-figure project-figure-frame project-figure-placeholder">Results figure forthcoming</div>
+    </article>
+    <article class="project-card">
+      <h3><a href="https://github.com/MatildeTristany/stdp_dfc">Learning Cortical Hierarchies</a></h3>
+      <p>I co-led research on using the timing of neural activity to update synapses and train deep networks with a biologically motivated learning rule.</p>
       <figure class="project-figure">
         <div class="project-figure-frame">
           <img class="hebbian-figure" src="assets/projects/temporal-hebbian-learning.jpg" alt="Neuron diagrams and timing curves comparing cortical and artificial learning rules" width="1325" height="715" loading="lazy">
@@ -33,46 +37,30 @@
       <a class="project-paper" href="https://doi.org/10.3389/fncom.2023.1136010" aria-label="View paper: Learning Cortical Hierarchies with Temporal Hebbian Updates">View paper</a>
     </article>
     <article class="project-card">
-      <h4><a href="https://github.com/MatildeTristany/strong_dfc">Strong Deep Feedback Control</a></h4>
-      <p>Extends Deep Feedback Control by using strong feedback to drive neural activity toward the target, then updating weights to reduce the control needed.</p>
+      <h3><a href="https://github.com/MatildeTristany/strong_dfc">Deep Feedback Control &amp; Strong DFC</a></h3>
+      <p>I co-led two studies on using feedback to assign credit in neural networks. Strong DFC extended the original method by learning weight updates that reduce the feedback needed.</p>
       <figure class="project-figure">
         <img src="assets/projects/strong-feedback-control.png" alt="Strong feedback control architecture and plots showing how control and loss change during training" width="1100" height="364" loading="lazy">
       </figure>
-      <a class="project-paper" href="https://proceedings.mlr.press/v162/meulemans22a.html" aria-label="View paper: Minimizing Control for Credit Assignment with Strong Feedback">View paper</a>
+      <div class="project-links">
+        <a class="project-paper" href="https://proceedings.neurips.cc/paper_files/paper/2021/hash/25048eb6a33209cb5a815bff0cf6887c-Abstract.html">DFC paper</a>
+        <a class="project-paper" href="https://github.com/MatildeTristany/deep_feedback_control">DFC code</a>
+        <a class="project-paper" href="https://proceedings.mlr.press/v162/meulemans22a.html">Strong DFC paper</a>
+      </div>
     </article>
     <article class="project-card">
-      <h4><a href="https://github.com/MatildeTristany/deep_feedback_control">Deep Feedback Control</a></h4>
-      <p>Uses a feedback controller to guide a network toward a desired output and determine how individual weights should change.</p>
-      <figure class="project-figure">
-        <div class="project-figure-frame">
-          <img class="feedback-figure" src="assets/projects/feedback-control.png" alt="Diagram linking a feedback controller, network layers, and a model neuron" width="1651" height="743" loading="lazy">
-        </div>
-      </figure>
-      <a class="project-paper" href="https://proceedings.neurips.cc/paper_files/paper/2021/hash/25048eb6a33209cb5a815bff0cf6887c-Abstract.html" aria-label="View paper: Credit Assignment in Neural Networks through Deep Feedback Control">View paper</a>
-    </article>
-  </div>
-  <h3>Selected Earlier Projects</h3>
-  <div class="project-grid">
-    <article class="project-card">
-      <h4><a href="https://github.com/MatildeTristany/deep-equilibrium-propagation">DEEP Equilibrium Propagation</a></h4>
-      <p>Extends equilibrium propagation to directed neural networks and compares DEEP with an asymmetric baseline on logic operations.</p>
+      <h3><a href="https://github.com/MatildeTristany/deep-equilibrium-propagation">DEEP Equilibrium Propagation</a></h3>
+      <p>I led the study extending equilibrium propagation to directed neural networks and compared the method with an asymmetric baseline on logic operations.</p>
       <figure class="project-figure">
         <img src="assets/projects/equilibrium-propagation.png" alt="Mean and median squared error over 100 training epochs, with interquartile and minimum-to-maximum bands" width="1100" height="377" loading="lazy">
       </figure>
       <a class="project-paper" href="https://arxiv.org/abs/2006.08798" aria-label="View paper: Equilibrium Propagation for Complete Directed Neural Networks">View paper</a>
     </article>
     <article class="project-card">
-      <h4><a href="https://github.com/MatildeTristany/graph-mining">Graph Mining</a></h4>
-      <p>Analyzes large directed social networks, finding weakly and strongly connected components with depth-first search and Gabow’s algorithm.</p>
+      <h3><a href="https://github.com/MatildeTristany/graph-mining">Graph Mining</a></h3>
+      <p>I analyzed large directed social networks using depth-first search and Gabow’s algorithm to find connected components, and used random sampling to estimate graph distances.</p>
       <figure class="project-figure">
         <img src="assets/projects/graph-distance-error.png" alt="Relative error of graph distance estimates at different settings of the Random Pairs algorithm" width="900" height="675" loading="lazy">
-      </figure>
-    </article>
-    <article class="project-card">
-      <h4><a href="https://github.com/MatildeTristany/pharmaceutical-clustering">Pharmaceutical Clustering</a></h4>
-      <p>Groups drug concentration curves over time using a Gaussian mixture, expectation maximization, and simulated annealing in Java.</p>
-      <figure class="project-figure">
-        <img src="assets/projects/pharmaceutical-curves.png" alt="Observed drug concentrations and three fitted curves over time" width="446" height="244" loading="lazy">
       </figure>
     </article>
   </div>

@@ -75,8 +75,8 @@
   border-radius: 10px;
   background: #ffffff80;
 }
-.project-card h4 { margin: 0; font: 700 1.1rem/1.4 Manrope, sans-serif; }
-.project-card h4 a { text-decoration: underline; text-underline-offset: .2em; }
+.project-card h3 { margin: 0; font: 700 1.1rem/1.4 Manrope, sans-serif; }
+.project-card h3 a { text-decoration: underline; text-underline-offset: .2em; }
 .project-card p { margin: .65rem 0 1rem; }
 .project-profile { font-weight: 600; }
 .project-figure { margin: 0 0 1rem; }
@@ -90,6 +90,18 @@
   background: #fff;
 }
 .project-paper { align-self: flex-start; font-size: .875rem; text-decoration: underline; text-underline-offset: .18em; }
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .85rem;
+}
+.project-figure-placeholder {
+  border: 1px dashed var(--line);
+  background: #f5f8f3;
+  color: var(--muted);
+  font-size: .875rem;
+  text-align: center;
+}
 .project-credits { margin-inline-start: 1rem; font-size: .875rem; }
 .project-figure-frame {
   display: grid;
