@@ -90,6 +90,10 @@
   background: #fff;
 }
 .project-paper { align-self: flex-start; font-size: .875rem; text-decoration: underline; text-underline-offset: .18em; }
+.project-card > .project-paper,
+.project-card > .project-links {
+  margin-block-start: auto;
+}
 .project-links {
   display: flex;
   flex-wrap: wrap;
@@ -147,4 +151,65 @@
 @media (min-width: 440px) {
   #contact { grid-template-columns: clamp(8rem, 23vw, 14rem) auto; }
   #contact .closing-art { max-width: none; }
+}
+
+/* Give laptop and desktop layouts more room while keeping readable line lengths. */
+@media (min-width: 54rem) {
+  body {
+    font-size: clamp(1.125rem, calc(.875rem + .35vw), 1.25rem);
+  }
+  header, .hero, .section, footer {
+    max-width: 82.5rem;
+    padding-inline: clamp(2rem, 3.25vw, 3rem);
+  }
+  .hero {
+    padding-bottom: 3.25rem;
+  }
+  .cover-image {
+    height: auto;
+    min-height: 260px;
+    aspect-ratio: 4.3;
+    margin-inline: 0;
+  }
+  .cover-image img {
+    position: absolute;
+    inset: 0;
+  }
+  .intro {
+    max-width: 66ch;
+    font-size: clamp(1.1875rem, calc(1rem + .35vw), 1.375rem);
+  }
+  .section {
+    padding-block: clamp(3.5rem, 5vw, 4.75rem);
+  }
+  .overview {
+    padding-top: 3rem;
+  }
+  .two-col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(2rem, 4vw, 4rem);
+  }
+  h2 {
+    font-size: clamp(2.375rem, 3vw, 2.875rem);
+  }
+  .section h3, .project-card h3 {
+    font-size: 1.25rem;
+  }
+  nav a, .button, .location, .section-heading > p,
+  .education p, .publications p:not(.date), .text-link {
+    font-size: 1rem;
+  }
+  .eyebrow, .tags span, .date, .detail, .pub-type, .project-paper,
+  .degree-awards h4, .degree-awards strong, .degree-awards span, .degree-awards small {
+    font-size: .9375rem;
+  }
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
+@media (min-width: 67rem) {
+  .project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
