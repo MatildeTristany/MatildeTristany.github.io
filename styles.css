@@ -153,31 +153,85 @@
   #contact .closing-art { max-width: none; }
 }
 
-/* Give laptop and desktop layouts more room while keeping readable line lengths. */
+/* Readable type and a balanced contact layout on small screens. */
+@media (max-width: 700px) {
+  body, .intro {
+    font-size: 1.09375rem;
+  }
+  nav a, .eyebrow, .hero .eyebrow, .tags span {
+    font-size: .875rem;
+  }
+  .location, .section-heading > p, .education p, .publications p:not(.date), .text-link {
+    font-size: 1rem;
+  }
+  #contact {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 1.5rem;
+    padding-block: 3rem;
+    text-align: center;
+  }
+  #contact .closing-art {
+    justify-self: center;
+    max-width: clamp(7.5rem, 36vw, 10rem);
+  }
+  #contact .contact-copy .eyebrow {
+    font-size: .875rem;
+    margin: 0 0 .65rem;
+  }
+  #contact .contact-copy h2 {
+    max-width: 21ch;
+    margin: 0 auto 1.25rem;
+    font-size: clamp(1.625rem, 7vw, 2.125rem);
+    text-wrap: balance;
+  }
+}
+
+/* Full-width desktop sections with gutters and bounded reading lengths. */
 @media (min-width: 54rem) {
+  :root {
+    --page-gutter: clamp(2rem, 3.25vw, 4rem);
+  }
   body {
-    font-size: clamp(1.125rem, calc(.875rem + .35vw), 1.25rem);
+    font-size: clamp(1.25rem, calc(1rem + .4vw), 1.5rem);
   }
   header, .hero, .section, footer {
-    max-width: 82.5rem;
-    padding-inline: clamp(2rem, 3.25vw, 3rem);
+    max-width: none;
+    padding-inline: var(--page-gutter);
   }
   .hero {
     padding-bottom: 3.25rem;
   }
+  .hero h1 {
+    font-size: clamp(4.25rem, 6vw, 6.5rem);
+  }
   .cover-image {
-    height: auto;
-    min-height: 260px;
-    aspect-ratio: 4.3;
-    margin-inline: 0;
+    height: clamp(15rem, 22vw, 22rem);
+    margin-inline: calc(-1 * var(--page-gutter));
+    border-radius: 0;
+  }
+  .cover-image img, .cover-image::after {
+    position: absolute;
+    top: 0;
+    width: 50%;
+    height: 100%;
   }
   .cover-image img {
-    position: absolute;
-    inset: 0;
+    left: 0;
+  }
+  .cover-image::after {
+    content: "";
+    right: 0;
+    background: url("assets/network-art.jpg") center 48% / cover no-repeat;
+    transform: scaleX(-1);
+    pointer-events: none;
+  }
+  .role {
+    font-size: clamp(1.5rem, 2vw, 1.875rem);
   }
   .intro {
-    max-width: 66ch;
-    font-size: clamp(1.1875rem, calc(1rem + .35vw), 1.375rem);
+    max-width: 65ch;
+    font-size: clamp(1.375rem, calc(1.125rem + .35vw), 1.625rem);
   }
   .section {
     padding-block: clamp(3.5rem, 5vw, 4.75rem);
@@ -189,19 +243,22 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: clamp(2rem, 4vw, 4rem);
   }
-  h2 {
-    font-size: clamp(2.375rem, 3vw, 2.875rem);
+  .two-col p, .timeline article > div > p, .project-card p {
+    max-width: 68ch;
   }
-  .section h3, .project-card h3 {
-    font-size: 1.25rem;
+  h2 {
+    font-size: clamp(2.5rem, 3.4vw, 3.5rem);
+  }
+  .section h3 {
+    font-size: clamp(1.375rem, 1.6vw, 1.625rem);
   }
   nav a, .button, .location, .section-heading > p,
   .education p, .publications p:not(.date), .text-link {
-    font-size: 1rem;
+    font-size: clamp(1.0625rem, 1.35vw, 1.25rem);
   }
   .eyebrow, .tags span, .date, .detail, .pub-type, .project-paper,
   .degree-awards h4, .degree-awards strong, .degree-awards span, .degree-awards small {
-    font-size: .9375rem;
+    font-size: clamp(1rem, 1.15vw, 1.125rem);
   }
   .project-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
