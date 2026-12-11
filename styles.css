@@ -154,7 +154,13 @@
 }
 
 @media (min-width: 701px) {
+  #contact {
+    grid-template-columns: clamp(10.5rem, 26vw, 18rem) auto;
+    justify-content: center;
+  }
+  #contact .contact-copy .eyebrow { margin: 0 0 1rem; }
   #contact .contact-copy h2 { font-size: clamp(1.625rem, 3.5vw, 3rem); }
+  #contact .contact-copy h2 span { display: block; }
 }
 
 /* Readable type and a balanced contact layout on small screens. */
