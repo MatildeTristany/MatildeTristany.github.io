@@ -149,8 +149,12 @@
   margin-inline: 0;
 }
 @media (min-width: 440px) {
-  #contact { grid-template-columns: clamp(8rem, 23vw, 14rem) auto; }
+  #contact { grid-template-columns: clamp(8.75rem, 24vw, 16rem) auto; }
   #contact .closing-art { max-width: none; }
+}
+
+@media (min-width: 701px) {
+  #contact .contact-copy h2 { font-size: clamp(1.625rem, 3.5vw, 3rem); }
 }
 
 /* Readable type and a balanced contact layout on small screens. */
@@ -173,7 +177,7 @@
   }
   #contact .closing-art {
     justify-self: center;
-    max-width: clamp(7.5rem, 36vw, 10rem);
+    max-width: clamp(8.5rem, 40vw, 11rem);
   }
   #contact .contact-copy .eyebrow {
     font-size: .875rem;
@@ -189,6 +193,9 @@
 
 /* Full-width desktop sections with gutters and bounded reading lengths. */
 @media (min-width: 54rem) {
+  .profile-avatar {
+    --portrait-size: clamp(11.25rem, 19vw, 20rem);
+  }
   :root {
     --page-gutter: clamp(2rem, 3.25vw, 4rem);
   }
